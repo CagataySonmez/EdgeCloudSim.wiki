@@ -1,5 +1,5 @@
 Welcome to the EdgeCloudSim wiki!
-Here is the pages provided in wiki:
+Here are the pages provided in wiki:
 
 * [[How to compile EdgeCloudSim application|How-to-compile-EdgeCloudSim-application]]
 * [[How to run EdgeCloudSim application in parallel|How-to-run-EdgeCloudSim-application-in-parallel]]
